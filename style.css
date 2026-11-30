@@ -280,3 +280,15 @@ body{background:#f6f9fa;color:#12283d;font-family:"DM Sans",Arial,sans-serif}
  .focus-icon{margin:16px 0 12px}
  .section{padding-top:78px;padding-bottom:78px}
 }
+
+
+/* Categorised LinkedIn skills section */
+.skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.skill-group{background:#fff;border:1px solid #dce7eb;border-radius:18px;padding:24px;box-shadow:0 8px 22px rgba(16,36,59,.035)}
+.skill-group-head{display:flex;align-items:flex-start;gap:13px;margin-bottom:18px}
+.skill-group-head>span{font:10px "DM Mono",monospace;color:#4d8992;background:#e8f2f4;border-radius:8px;padding:7px 8px}
+.skill-group h3{font-size:17px;line-height:1.35;color:#10243b;margin:3px 0 0;font-weight:800}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+.skill-tags span{display:inline-flex;align-items:center;background:#f0f6f7;border:1px solid #dce9eb;border-radius:999px;padding:7px 11px;color:#355b68;font-size:11px;font-weight:600;line-height:1.35}
+.skills-note{margin:20px 0 0;color:#657583;font-size:12px;line-height:1.8}
+@media(max-width:700px){.skill-groups{grid-template-columns:1fr}.skill-group{padding:20px}.skill-group h3{font-size:16px}}
