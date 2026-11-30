@@ -363,3 +363,12 @@ body{background:#fffaf6;color:#171b27}
  .portrait-frame{box-shadow:10px 10px 0 #ffede5}
  .focus-cards article{border-radius:15px}
 }
+
+
+.hero-badge{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 13px;border-radius:999px;background:#fff;color:#5a4a43;border:1px solid #f1dfd5;font:700 9px "DM Mono",monospace;letter-spacing:1px;box-shadow:0 6px 16px rgba(33,26,23,.035)}
+.hero-badge span{color:#ff6b35;font-size:14px}
+.section-top .kicker{font-size:10px}
+.project{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.skill-group{transition:transform .22s ease,box-shadow .22s ease}
+.skill-group:hover{transform:translateY(-4px);box-shadow:0 15px 30px rgba(33,26,23,.08)}
+@media(max-width:700px){.hero-badge{font-size:8px;gap:7px}}
