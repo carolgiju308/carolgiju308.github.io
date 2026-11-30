@@ -211,3 +211,72 @@ body{background:#f5f7f8;color:#152536;font-family:"DM Sans","Manrope",Arial,sans
  .skills article{border-radius:12px;margin:4px}
  .contact h2{letter-spacing:-2px}
 }
+
+
+/* Outskill-inspired portfolio layout — bold learning-platform energy, original content */
+:root{--navy:#10243b;--navy2:#1c3b55;--ink:#12283d;--gold:#4d8992;--teal:#4d8992;--teal-soft:#e4f0f1;--ivory:#f6f9fa;--line:#dce7eb}
+body{background:#f6f9fa;color:#12283d;font-family:"DM Sans",Arial,sans-serif}
+.header{background:rgba(255,255,255,.94);border-bottom:1px solid #e4ecef;box-shadow:0 8px 28px rgba(16,36,59,.045)}
+.nav{height:86px}.logo{font-size:31px}.navlinks a{font-size:13px;color:#40566a}.navlinks .navbutton{padding:14px 22px;box-shadow:0 8px 20px rgba(16,36,59,.12)}
+.hero{width:min(1320px,calc(100% - 80px));min-height:720px;padding-top:76px;padding-bottom:90px;grid-template-columns:1.05fr .95fr;gap:54px}
+.hero:before{content:"";position:absolute;z-index:0;right:-90px;top:70px;width:570px;height:570px;border-radius:50%;background:radial-gradient(circle,#e2f0f1 0%,rgba(226,240,241,.35) 48%,transparent 70%);pointer-events:none}
+.hero-copy,.portrait-wrap{z-index:1}
+.eyebrow{background:#e8f2f4;color:#315b6d;border:1px solid #d9e9eb;border-radius:999px;padding:11px 16px;font-size:10px;font-weight:700}
+.eyebrow i{background:#4d8992;box-shadow:0 0 0 4px #d8eaec}
+.hero-intro{color:#4d8992;font-weight:700;letter-spacing:1.7px;margin-top:39px}
+.hero h1{font-family:"DM Sans",Arial,sans-serif;font-weight:800;font-size:clamp(58px,6.5vw,88px);letter-spacing:-5.5px;line-height:1.02;color:#10243b}
+.hero h1 em{color:#4d8992;font-style:normal}
+.hero-desc{font-size:16px;line-height:1.9;color:#5f7180;max-width:570px}
+.hero-desc strong{color:#203e56}
+.btn{padding:16px 25px;font-size:13px;box-shadow:0 6px 18px rgba(16,36,59,.06)}
+.btn-dark{background:#10243b;box-shadow:0 10px 24px rgba(16,36,59,.17)}
+.btn-line{background:#fff;border-color:#d5e1e6}
+.portrait-wrap{height:570px}
+.portrait-frame{width:min(100%,470px);height:535px;padding:10px 10px 44px;border-radius:28px;background:#dbe9ed;box-shadow:22px 22px 0 #dcebed}
+.portrait-frame:before{inset:10px 10px 44px;border-radius:19px}
+.portrait{border-radius:19px;object-position:center 20%}
+.portrait-label{font-weight:700}
+.portrait-note{border-radius:17px;padding:18px 21px;box-shadow:0 16px 35px rgba(16,36,59,.14)}
+.portrait-stamp{border-radius:19px;background:#4d8992;box-shadow:0 12px 26px rgba(16,36,59,.16)}
+.ticker{background:#10243b;color:#fff;padding:20px 0;font-weight:500}
+.ticker i{color:#9cc9cc}
+.focus-band{background:#10243b;color:#fff;padding:92px 0;position:relative;overflow:hidden}
+.focus-band:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-160px;bottom:-300px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+.focus-inner{display:grid;grid-template-columns:.82fr 1.18fr;gap:60px;align-items:center;position:relative;z-index:1}
+.focus-kicker{font:10px "DM Mono",monospace;letter-spacing:1.5px;color:#9cc9cc}
+.focus-heading h2{font-size:clamp(38px,4.4vw,57px);line-height:1.1;letter-spacing:-2.5px;margin:19px 0;color:#fff}
+.focus-heading h2 em{font-style:normal;color:#9cc9cc}
+.focus-heading p{max-width:380px;color:#c5d4df;font-size:14px;line-height:1.9}
+.focus-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.focus-cards article{min-height:245px;padding:20px 17px;background:#1b3851;border:1px solid rgba(255,255,255,.12);border-radius:17px;display:flex;flex-direction:column;transition:transform .2s,background .2s}
+.focus-cards article:hover{transform:translateY(-6px);background:#234760}
+.focus-cards article>span{font:10px "DM Mono",monospace;color:#9cc9cc}
+.focus-icon{width:43px;height:43px;border-radius:13px;background:#2d5367;color:#b8e0e1;display:grid;place-items:center;font-size:22px;margin:24px 0 16px}
+.focus-cards h3{font-size:16px;margin:0 0 9px;color:#fff}
+.focus-cards p{font-size:11px;line-height:1.8;color:#c4d3dd;margin:0}
+.section{padding-top:112px;padding-bottom:112px}
+.kicker{font-weight:700;letter-spacing:1.3px}
+.about h2,.section-top h2{font-family:"DM Sans",Arial,sans-serif;font-weight:800;letter-spacing:-2.7px}
+.work,.journey{background:#edf3f5}
+.project{border-radius:19px;padding:21px;box-shadow:0 8px 24px rgba(16,36,59,.04)}
+.project:hover{box-shadow:0 18px 35px rgba(16,36,59,.1)}
+.project-art{border-radius:13px}
+.project h3{font-family:"DM Sans",Arial,sans-serif;font-weight:800}
+.skills{border:0;gap:14px}
+.skills article{border:1px solid #e0e9ec;border-radius:17px;background:#fff;box-shadow:0 8px 22px rgba(16,36,59,.035)}
+.education{border-radius:19px}
+.contact{background:linear-gradient(125deg,#10243b 0%,#183b55 66%,#356c76 100%)}
+.footer{border-top:1px solid #dce7eb}
+@media(max-width:1000px){.focus-inner{grid-template-columns:1fr;gap:30px}.focus-cards{max-width:800px}}
+@media(max-width:700px){
+ .hero{width:calc(100% - 38px);padding-top:48px;gap:24px}
+ .hero h1{font-size:clamp(49px,12vw,70px);letter-spacing:-3px}
+ .portrait-frame{border-radius:18px;box-shadow:10px 10px 0 #dcebed}
+ .portrait-frame:before,.portrait{border-radius:11px}
+ .focus-band{padding:70px 0}
+ .focus-inner{gap:25px}
+ .focus-cards{grid-template-columns:1fr}
+ .focus-cards article{min-height:unset;padding:18px}
+ .focus-icon{margin:16px 0 12px}
+ .section{padding-top:78px;padding-bottom:78px}
+}
