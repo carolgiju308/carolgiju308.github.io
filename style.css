@@ -372,3 +372,22 @@ body{background:#fffaf6;color:#171b27}
 .skill-group{transition:transform .22s ease,box-shadow .22s ease}
 .skill-group:hover{transform:translateY(-4px);box-shadow:0 15px 30px rgba(33,26,23,.08)}
 @media(max-width:700px){.hero-badge{font-size:8px;gap:7px}}
+
+/* Multi-page portfolio layouts */
+.inner-page{padding-top:105px;padding-bottom:115px;min-height:70vh}
+.inner-page>h1{font-size:clamp(48px,7vw,82px);line-height:1.02;letter-spacing:-4px;color:#111827;margin:28px 0}
+.inner-page>h1 em{font-family:"Playfair Display",serif;color:#ed6638;font-weight:500}
+.inner-page .lead{max-width:720px;font-size:18px;line-height:1.8;color:#626775;margin:0 0 48px}
+.inner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 38px}
+.inner-grid article,.simple-projects>a,.simple-projects>article{display:block;background:#fff;border:1px solid #f0e4dc;border-radius:18px;padding:28px;color:#202536;text-decoration:none;box-shadow:0 8px 24px rgba(33,26,23,.04)}
+.inner-grid article>span,.simple-projects>a>span,.simple-projects>article>span,.contact-links span{font:10px "DM Mono",monospace;letter-spacing:1px;color:#e65e2f}
+.inner-grid h2{font-size:24px;line-height:1.25;margin:16px 0 12px;color:#141927}
+.inner-grid p,.simple-projects p{font-size:14px;line-height:1.8;color:#626775;margin:10px 0 0}
+.simple-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:38px}
+.simple-projects b{display:block;font-size:19px;color:#141927;margin:9px 0}
+.simple-projects>a:hover{transform:translateY(-3px);border-color:#ffb294}
+.simple-projects>a{transition:.2s}
+.contact-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.contact-links a{padding:28px;border-radius:18px;background:#111827;color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:22px}
+.contact-links a b{font-size:20px}.contact-links a:hover{background:#202b3d}
+@media(max-width:700px){.inner-page{padding-top:65px;padding-bottom:75px}.inner-page>h1{letter-spacing:-2.5px}.inner-page .lead{font-size:16px}.inner-grid,.simple-projects,.contact-links{grid-template-columns:1fr}.inner-grid article,.simple-projects>a,.simple-projects>article{padding:22px}}
