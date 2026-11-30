@@ -391,3 +391,15 @@ body{background:#fffaf6;color:#171b27}
 .contact-links a{padding:28px;border-radius:18px;background:#111827;color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:22px}
 .contact-links a b{font-size:20px}.contact-links a:hover{background:#202b3d}
 @media(max-width:700px){.inner-page{padding-top:65px;padding-bottom:75px}.inner-page>h1{letter-spacing:-2.5px}.inner-page .lead{font-size:16px}.inner-grid,.simple-projects,.contact-links{grid-template-columns:1fr}.inner-grid article,.simple-projects>a,.simple-projects>article{padding:22px}}
+
+/* Refined dark header theme + seamless page transitions */
+body{opacity:0;transition:opacity .28s ease}
+body.page-ready{opacity:1}
+@media(prefers-reduced-motion:reduce){body{transition:none}}
+.header{background:#111827;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 8px 28px rgba(17,24,39,.14)}
+.header .logo{color:#fff}
+.header .logo span{color:#ff6b35}
+.header .navlinks a{color:#e8eaf0;transition:color .18s ease,background .18s ease,transform .18s ease}
+.header .navlinks a:hover{color:#ff9874}
+.header .navlinks .navbutton{background:#ff6b35;color:#fff;border:1px solid #ff6b35}
+.header .navlinks .navbutton:hover{background:#e95625;color:#fff;transform:translateY(-1px)}
