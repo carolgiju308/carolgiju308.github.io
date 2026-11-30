@@ -292,3 +292,74 @@ body{background:#f6f9fa;color:#12283d;font-family:"DM Sans",Arial,sans-serif}
 .skill-tags span{display:inline-flex;align-items:center;background:#f0f6f7;border:1px solid #dce9eb;border-radius:999px;padding:7px 11px;color:#355b68;font-size:11px;font-weight:600;line-height:1.35}
 .skills-note{margin:20px 0 0;color:#657583;font-size:12px;line-height:1.8}
 @media(max-width:700px){.skill-groups{grid-template-columns:1fr}.skill-group{padding:20px}.skill-group h3{font-size:16px}}
+
+/* Outskill-inspired visual refresh: bold, high-contrast learning platform aesthetic */
+:root{--navy:#111827;--navy2:#202b3d;--ink:#121827;--gold:#ff6b35;--teal:#ff6b35;--teal-soft:#fff0e9;--ivory:#fffaf6;--line:#eee4dc}
+body{background:#fffaf6;color:#171b27}
+.header{background:rgba(255,250,246,.94);border-bottom:1px solid #eee4dc;box-shadow:0 8px 30px rgba(20,20,30,.045)}
+.logo{color:#141927}.logo span{color:#ff6b35}
+.navlinks a{color:#515766}.navlinks a:hover{color:#ff6b35}
+.navlinks .navbutton{background:#ff6b35;color:#fff;border-radius:999px;box-shadow:0 9px 22px rgba(255,107,53,.22)}
+.navlinks .navbutton:hover{background:#e95625;color:#fff}
+.hero{min-height:690px}
+.hero:before{background:radial-gradient(circle,#ffe1d1 0%,rgba(255,225,209,.42) 48%,transparent 72%)}
+.eyebrow{background:#fff0e9;border-color:#ffddcf;color:#a94322}
+.eyebrow i{background:#ff6b35;box-shadow:0 0 0 4px #ffe1d5}
+.hero-intro,.kicker{color:#e65e2f}
+.hero h1{color:#111827}
+.hero h1 em{color:#f16636}
+.hero-desc{color:#606574}.hero-desc strong{color:#202b3d}
+.btn-dark{background:#ff6b35;color:#fff;box-shadow:0 10px 24px rgba(255,107,53,.22)}
+.btn-dark:hover{background:#e95625}
+.btn-dark b{color:#fff}
+.btn-line{background:#fff;border-color:#e9d9ce;color:#202b3d}
+.btn-line:hover{border-color:#ff9a75;background:#fff7f2}
+.portrait-frame{background:#ffe4d8;box-shadow:20px 20px 0 #ffede5}
+.portrait-note b{color:#ff6b35}
+.portrait-stamp{background:#ff6b35}
+.ticker{background:#111827;color:#fff}
+.ticker i{color:#ff9874}
+.focus-band{background:#111827}
+.focus-band:after{border-color:rgba(255,107,53,.25)}
+.focus-kicker{color:#ff9b78}
+.focus-heading h2 em{color:#ff9874}
+.focus-cards article{background:#202b3d;border-color:rgba(255,255,255,.1);border-radius:18px}
+.focus-cards article:hover{background:#29364b}
+.focus-icon{background:#3a3440;color:#ffad91}
+.about h2,.section-top h2{color:#141927}
+.about h2 em,.section-top h2 em{color:#ed6638}
+.work,.journey{background:#fff2eb;border-color:#f1dfd5}
+.project{border-color:#f0e4dc;box-shadow:0 8px 25px rgba(33,26,23,.045)}
+.project:hover{border-color:#ffb294;box-shadow:0 18px 35px rgba(33,26,23,.09)}
+.project.p-dark{background:#171d2b;border-color:#171d2b}
+.project-meta b{color:#ff6b35}
+.tags span{background:#fff1e9;border-color:#f7dfd2;color:#a94b2a}
+.p-dark .tags span{background:#303545;border-color:#454c5d;color:#ffe1d5}
+.skills article{border-color:#f0e4dc}
+.skills article>span{color:#ff6b35}
+.skills h3{color:#141927}
+.timeline{border-color:#e4cfc3}
+.timeline article:before{background:#ff6b35;box-shadow:0 0 0 5px #ffe5da}
+.timeline time,.timeline article>span{color:#d95a30}
+.timeline article>span{border-color:#f2cdbd}
+.education{border-color:#f0e4dc}
+.education .gold{color:#e65e2f}
+.inline-link{color:#d9562d}
+.inline-link:hover{color:#a94322}
+.skill-group{border-color:#f0e4dc;box-shadow:0 8px 24px rgba(33,26,23,.045)}
+.skill-group-head>span{background:#fff0e9;color:#e65e2f}
+.skill-group h3{color:#141927}
+.skill-tags span{background:#fff5ef;border-color:#f3dfd4;color:#9c4a2e}
+.skills-note{color:#686b76}
+.contact{background:linear-gradient(125deg,#111827 0%,#202b3d 70%,#6c392d 130%)}
+.contact:before{border-color:rgba(255,107,53,.18)}
+.contact .kicker{color:#ffad91}
+.contact h2 em{color:#ff9874}
+.btn-ivory{background:#ff6b35;color:#fff}
+.btn-ivory:hover{background:#e95625}
+.btn-outline-light{border-color:rgba(255,255,255,.4);color:#fff}
+.footer{border-color:#eee4dc}
+@media(max-width:700px){
+ .portrait-frame{box-shadow:10px 10px 0 #ffede5}
+ .focus-cards article{border-radius:15px}
+}
