@@ -1089,3 +1089,15 @@ body{background:#070b16!important;color:#f2f6ff!important}
 .workshop-entry h2{margin:12px 0;color:#f2f6ff}
 .workshop-entry p{color:#aebdd5;line-height:1.9}
 @media(max-width:700px){.education-cards{grid-template-columns:1fr}}
+
+
+/* Consistent highlight card treatment */
+.highlights-section .highlight-card,
+.highlights-section .highlight-academic,
+.highlights-section .highlight-featured{
+  background:#101f39!important;
+  border:1px solid #2b4167!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.28)!important;
+}
+.highlights-section .highlight-card h3{color:#f2f6ff!important}
+.highlights-section .highlight-card p{color:#aebdd5!important}
