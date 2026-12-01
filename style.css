@@ -1089,3 +1089,27 @@ body{background:#070b16!important;color:#f2f6ff!important}
 .workshop-entry h2{margin:12px 0;color:#f2f6ff}
 .workshop-entry p{color:#aebdd5;line-height:1.9}
 @media(max-width:700px){.education-cards{grid-template-columns:1fr}}
+
+
+/* App-like section navigation: each header item opens as its own page view */
+body.page-mode main{min-height:calc(100vh - 150px)}
+body.page-mode main>*{display:none!important}
+body.page-mode main>#about,
+body.page-mode main>#work,
+body.page-mode main>#skills,
+body.page-mode main>#journey,
+body.page-mode main>#education,
+body.page-mode main>#workshops,
+body.page-mode main>#certifications,
+body.page-mode main>#contact{display:block!important;min-height:calc(100vh - 150px);animation:sectionPageIn .32s ease both}
+body.page-mode.page-home main>#home,
+body.page-mode.page-home main>#highlights,
+body.page-mode.page-home main>.ticker,
+body.page-mode.page-home main>.focus-band{display:block!important;animation:sectionPageIn .32s ease both}
+body.page-mode.page-home main>#home{display:grid!important}
+body.page-mode.page-home main>.ticker{display:block!important}
+body.page-mode.page-home main>.focus-band{display:block!important}
+body.page-mode .header .navlinks a[aria-current="page"]{color:#67e8f9!important}
+body.page-mode .header .navlinks a[aria-current="page"]:not(.navbutton){text-shadow:0 0 14px rgba(56,189,248,.35)}
+@keyframes sectionPageIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){body.page-mode main>*{animation:none!important}}
