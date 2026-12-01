@@ -99,16 +99,31 @@
 </main><footer class="footer shell"><a class="logo" href="#home">CG<span>.</span></a><p>Made with curiosity by Caroline Giju.</p><a class="footer-email" href="mailto:carolsarag2008@gmail.com">carolsarag2008@gmail.com</a><span>© 2026 / PORTFOLIO</span></footer>
 <script>
 document.addEventListener("DOMContentLoaded",()=>{
-  requestAnimationFrame(()=>document.body.classList.add("page-ready"));
-  document.querySelectorAll('.navlinks a[href$=".html"]').forEach(link=>{
-    link.addEventListener("click",event=>{
-      const url=new URL(link.href,window.location.href);
-      if(url.origin!==location.origin || url.pathname===location.pathname) return;
-      event.preventDefault();
-      document.body.classList.remove("page-ready");
-      setTimeout(()=>{window.location.href=url.href;},220);
+  const validPages=["home","about","work","skills","journey","education","workshops","certifications","contact"];
+  const pageLinks=[...document.querySelectorAll(".navlinks a[href^='#']")];
+  function showPage(page,updateUrl=true){
+    if(!validPages.includes(page)) page="home";
+    document.body.classList.remove("page-home","page-about","page-work","page-skills","page-journey","page-education","page-workshops","page-certifications","page-contact");
+    document.body.classList.add("page-mode","page-"+page);
+    pageLinks.forEach(link=>{
+      const active=link.getAttribute("href")==="#"+page;
+      if(active) link.setAttribute("aria-current","page");
+      else link.removeAttribute("aria-current");
     });
-  });
+    if(updateUrl) history.pushState({page},"","#"+page);
+    window.scrollTo({top:0,behavior:"instant"});
+  }
+  pageLinks.forEach(link=>link.addEventListener("click",event=>{
+    event.preventDefault();
+    showPage(link.getAttribute("href").slice(1));
+  }));
+  document.querySelectorAll('a.logo[href="#home"]').forEach(link=>link.addEventListener("click",event=>{
+    event.preventDefault();
+    showPage("home");
+  }));
+  window.addEventListener("popstate",()=>showPage(location.hash.slice(1)||"home",false));
+  showPage(location.hash.slice(1)||"home",false);
+  requestAnimationFrame(()=>document.body.classList.add("page-ready"));
 });
 window.addEventListener("pageshow",()=>document.body.classList.add("page-ready"));
 </script></body></html>
