@@ -679,3 +679,20 @@ body{background:#11121c;color:#eef0fa}
  .portrait-frame{box-shadow:none}
  .portrait-frame:after{background:linear-gradient(to bottom,transparent 58%,#11121c 100%)}
 }
+
+
+/* Portrait feathering on all four sides */
+.portrait{
+  -webkit-mask-image:radial-gradient(ellipse 82% 78% at 50% 48%,#000 43%,rgba(0,0,0,.92) 58%,rgba(0,0,0,.55) 76%,transparent 100%);
+  mask-image:radial-gradient(ellipse 82% 78% at 50% 48%,#000 43%,rgba(0,0,0,.92) 58%,rgba(0,0,0,.55) 76%,transparent 100%);
+}
+.portrait-frame:after{background:transparent}
+.highlight-mark.heritage-mark{
+  width:54px;height:54px;border-radius:16px;display:grid;place-items:center;
+  position:relative;background:linear-gradient(145deg,#343253,#24243a);
+  border:1px solid rgba(166,156,255,.32);color:#e9e7ff;font-size:21px;font-weight:700;
+  letter-spacing:-1px;box-shadow:0 7px 18px rgba(0,0,0,.2)
+}
+.highlight-mark.heritage-mark span{
+  position:absolute;right:5px;top:3px;color:#aaa1ff;font-size:13px
+}
