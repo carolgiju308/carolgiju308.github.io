@@ -98,37 +98,32 @@
 <section class="contact section" id="contact"><div class="shell contact-inner"><div class="kicker">05 / SAY HELLO</div><h2>Good ideas start<br>with a <em>conversation.</em></h2><p>Interested in technology, learning and meaningful collaboration? Let's connect.</p><div class="actions"><a class="btn btn-ivory" href="https://in.linkedin.com/in/caroline-giju-347230421" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="btn btn-outline-light email-cta" href="mailto:carolsarag2008@gmail.com">Email me · carolsarag2008@gmail.com ↗</a><a class="btn btn-outline-light" href="https://github.com/carolgiju308" target="_blank" rel="noopener">Explore GitHub ↗</a></div></div></section>
 </main><footer class="footer shell"><a class="logo" href="#home">CG<span>.</span></a><p>Made with curiosity by Caroline Giju.</p><a class="footer-email" href="mailto:carolsarag2008@gmail.com">carolsarag2008@gmail.com</a><span>© 2026 / PORTFOLIO</span></footer>
 <script>
-document.addEventListener("DOMContentLoaded",()=>{
+(()=>{
   const pages=["home","about","work","skills","journey","education","workshops","certifications","contact"];
-  const nav=document.querySelector(".navlinks");
-  const logo=document.querySelector(".header .logo");
+  const nav=document.querySelector(".header .navlinks");
   function showPage(page){
     if(!pages.includes(page)) return;
     document.body.classList.remove(...pages.map(name=>"page-"+name));
     document.body.classList.add("page-mode","page-"+page);
-    nav?.querySelectorAll('a[href^="#"]').forEach(link=>{
+    nav?.querySelectorAll("a[href^='#']").forEach(link=>{
       if(link.getAttribute("href")==="#"+page) link.setAttribute("aria-current","page");
       else link.removeAttribute("aria-current");
     });
-    window.scrollTo(0,0);
+    window.scrollTo({top:0,left:0,behavior:"instant"});
     const main=document.querySelector("main");
     if(main) main.setAttribute("aria-label",page==="home"?"Home":page.charAt(0).toUpperCase()+page.slice(1));
   }
-  nav?.addEventListener("click",event=>{
-    const link=event.target.closest('a[href^="#"]');
+  document.addEventListener("click",event=>{
+    const target=event.target;
+    if(!(target instanceof Element)) return;
+    const link=target.closest(".header .navlinks a[href^='#'], .header .logo");
     if(!link) return;
-    const page=link.getAttribute("href").slice(1);
-    if(!pages.includes(page)) return;
     event.preventDefault();
-    event.stopPropagation();
+    event.stopImmediatePropagation();
+    const page=link.classList.contains("logo")?"home":link.getAttribute("href").slice(1);
     showPage(page);
   },true);
-  logo?.addEventListener("click",event=>{
-    event.preventDefault();
-    event.stopPropagation();
-    showPage("home");
-  },true);
   showPage("home");
-  requestAnimationFrame(()=>document.body.classList.add("page-ready"));
-});
+  document.body.classList.add("page-ready");
+})();
 </script></body></html>
